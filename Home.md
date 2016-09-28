@@ -7,7 +7,7 @@ We are hanyang university ericacampus team.
 언어  👍 
 자바
 프로젝트  👍 
-안드로이드로 실생활에 필요한 어플리케이션을 개발하자.
+실생활에 필요한 어플리케이션을 개발하자.
 멤버
 http://ggjae.github.io
 http://kimdg1105.github.io
