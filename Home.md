@@ -1,24 +1,27 @@
 #Welcome to the 2016msami wiki!
 
-##We are hanyang university ericacampus team.
+##We are hanyang university ERICA campus team.
 
-###이름  👍 
+###name  👍 
 
-* 박재용 김민상 김동규
+* Jaeyong Park 
+* Minsang Kim
+* DongGyu Kim
 
-###소개 👍 
+###introduce 👍 
 
-* 안드로이드 개발자들
+* Android Developer
 
-###언어  👍 
+###programming language  👍 
 
-* 자바
+* JAVA,Python, etc...
 
-###프로젝트  👍 
+###project  👍 
 
-* 한양대학교 대학생에게 필요한 안드로이드 어플리케이션을 개발 ( ex) 급식,과사무실전화번호,버스,강의실대여,마이크대여 ) - 자바이용
+* Develop Android application for Hanyang University Student.
+  (ex) Food, Office phone number, Bus schedule, class rental, mic rental ) -> Using Java
 
-###멤버
+###Member's git address
 
 http://ggjae.github.io
 
