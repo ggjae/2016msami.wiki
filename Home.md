@@ -1,27 +1,23 @@
-#Welcome to the 2016msami wiki!
+#2016msami 개발팀에 오신것을 환영합니다!
 
-##We are hanyang university ERICA campus team.
+##저희는 한양대생을 위한 어플을 만드는 팀입니다.
 
-###name  👍 
+###팀원이름  👍 
 
-* Jaeyong Park 
-* Minsang Kim
-* DongGyu Kim
+* 박재용 
+* 김민상
+* 김동규
 
-###introduce 👍 
+###개발에 사용하는 언어  👍 
 
-* Android Developer
+* JAVA를 이용하여 개발(Android studio 위주)
 
-###programming language  👍 
+###프로젝트 설명  👍 
 
-* JAVA,Python, etc...
+* 한양대생의 대학생활을 편리하게 만드는 앱 개발이 목적입니다.
+학식,과사무실 번호, 버스 스케줄, 교실 대여, 마이크 대여 등을 도와주는 어플을 개발합니다.
 
-###project  👍 
-
-* Develop Android application for Hanyang University Student.
-  (ex) Food, Office phone number, Bus schedule, class rental, mic rental ) -> Using Java
-
-###Member's git address
+###팀원들의 github 주소
 
 http://ggjae.github.io
 
